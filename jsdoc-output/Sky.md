@@ -1,0 +1,12 @@
+# Sky
+
+**카테고리:** Graphics
+
+## 메서드
+
+### 생성자
+
+#### 매개변수
+
+- `scene`: `Scene` - The scene owning the sky.
+
